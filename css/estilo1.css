@@ -1,0 +1,25 @@
+h1{
+    background-color: rgb(174, 31, 31);
+    color: rgb(152, 123, 181);
+    padding: 20px;
+    border: 10px;
+    border-style: solid;
+    margin: 30px;
+}
+h2{
+    color: rgb(18, 209, 47);
+}
+p{
+    background-color: aquamarine;
+    color: forestgreen;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 20px;
+    padding: 20px;
+    border: 10px;
+    border-style: double;
+    border-color: brown;
+}
+img{
+    width: 400px;
+    height: 200px;
+}
